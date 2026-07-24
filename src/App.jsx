@@ -22,8 +22,6 @@ function App() {
       <Features />
       <Highlights />
       <Footer />
-      <div className='h-dvh'>Hello</div>
-      <div className='h-dvh' />
     </>
   );
 }
